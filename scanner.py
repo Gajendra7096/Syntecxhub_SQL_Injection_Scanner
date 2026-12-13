@@ -1,19 +1,4 @@
 #!/usr/bin/env python3
-"""
-Simple SQL injection scanner - for authorized testing only.
-
-Quick use:
-    python scanner.py
-    python scanner.py "http://127.0.0.1:8000/vulnerable?id=1"
-    python scanner.py "http://127.0.0.1/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit" ^
-        --cookie "PHPSESSID=abc123; security=low"
-
-Only localhost is allowed by default. To scan a lab host you own:
-    python scanner.py "https://lab.local/app?id=1" --allow lab.local --authorized
-
-Test techniques: error-based, boolean-based, UNION-based, time-based.
-Results are printed and saved in the results/ folder.
-"""
 
 import argparse
 import difflib
