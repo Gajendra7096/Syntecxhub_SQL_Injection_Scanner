@@ -1,4 +1,4 @@
-# Simple SQL Injection Scanner
+# SQL Injection Scanner
 
 A small Python script that tests web inputs for common SQL injection patterns.
 It sends a few crafted requests, looks for signs of injection, and saves the
